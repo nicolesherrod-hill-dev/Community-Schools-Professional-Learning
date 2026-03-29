@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<!-- saved from url=(0126)file:///Users/nicole.sherrod-hill/Desktop/Easton%20Elementary%20%E2%80%94%20Community%20Schools%20Professional%20Learning.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Easton Elementary — Community Schools Professional Learning</title>
+<link href="./Easton Elementary — Community Schools Professional Learningindex_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --navy:   #0D2B55;
+    --navy2:  #163A6E;
+    --teal:   #0A7B74;
+    --teal2:  #0EA89E;
+    --gold:   #E8A020;
+    --gold2:  #F5C557;
+    --cream:  #FDF8F1;
+    --warm:   #F9EFE0;
+    --white:  #FFFFFF;
+    --gray1:  #F2F4F7;
+    --gray2:  #E3E7EF;
+    --gray3:  #98A3B8;
+    --text:   #1A2640;
+    --text2:  #4A5568;
+    --red:    #C0392B;
+    --green:  #1E7C4A;
+    --radius: 14px;
+    --shadow: 0 4px 24px rgba(13,43,85,0.10);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* ── NAV ── */
+  .site-header {
+    background: var(--navy);
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+  }
+  .site-header .brand {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .site-header .brand-icon {
+    width: 36px; height: 36px; background: var(--gold);
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .site-header .brand-text {
+    font-family: 'Playfair Display', serif;
+    color: var(--white); font-size: 17px; font-weight: 700; line-height: 1.2;
+  }
+  .site-header .brand-sub {
+    color: var(--gold2); font-size: 11px; font-weight: 400; font-family: 'Source Sans 3', sans-serif;
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .progress-bar-global {
+    height: 3px; background: var(--navy2);
+    position: absolute; bottom: 0; left: 0; right: 0;
+  }
+  .progress-bar-fill {
+    height: 100%; background: var(--gold);
+    width: 0%; transition: width 0.5s ease;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 60%, #0A4A80 100%);
+    padding: 64px 32px 56px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(232,160,32,0.08);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: -80px; left: -40px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    background: rgba(10,123,116,0.12);
+    pointer-events: none;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(232,160,32,0.18);
+    color: var(--gold2);
+    border: 1px solid rgba(232,160,32,0.35);
+    border-radius: 999px;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 5px 16px; margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--white);
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 900; line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .hero h1 span { color: var(--gold2); }
+  .hero-sub {
+    color: rgba(255,255,255,0.72);
+    font-size: 17px; font-weight: 300;
+    max-width: 560px; margin: 0 auto 36px;
+    line-height: 1.65;
+  }
+  .hero-meta {
+    display: flex; align-items: center; justify-content: center;
+    gap: 28px; flex-wrap: wrap;
+  }
+  .hero-meta-item {
+    display: flex; align-items: center; gap: 8px;
+    color: rgba(255,255,255,0.65); font-size: 14px;
+  }
+  .hero-meta-item .dot {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--gold);
+  }
+
+  /* ── LAYOUT ── */
+  .main-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  /* ── MODULE TABS ── */
+  .module-nav {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .mod-tab {
+    background: var(--white);
+    border: 2px solid var(--gray2);
+    border-radius: var(--radius);
+    padding: 16px 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .mod-tab::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 4px; background: var(--gray2);
+    transition: background 0.2s;
+  }
+  .mod-tab.active {
+    border-color: var(--navy);
+    box-shadow: var(--shadow);
+  }
+  .mod-tab.active::before { background: var(--gold); }
+  .mod-tab.completed::before { background: var(--green); }
+  .mod-tab:hover:not(.active) {
+    border-color: var(--navy2);
+    transform: translateY(-2px);
+    box-shadow: 0 2px 12px rgba(13,43,85,0.08);
+  }
+  .mod-tab .tab-num {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--gray3); margin-bottom: 4px;
+  }
+  .mod-tab.active .tab-num { color: var(--navy); }
+  .mod-tab .tab-title {
+    font-size: 13px; font-weight: 600; color: var(--text2); line-height: 1.3;
+  }
+  .mod-tab.active .tab-title { color: var(--navy); }
+  .mod-tab .tab-time {
+    font-size: 11px; color: var(--gray3); margin-top: 5px;
+  }
+  .mod-tab .check-icon {
+    display: none; position: absolute; top: 10px; right: 10px;
+    width: 18px; height: 18px; background: var(--green);
+    border-radius: 50%; color: white; font-size: 10px;
+    align-items: center; justify-content: center;
+  }
+  .mod-tab.completed .check-icon { display: flex; }
+
+  /* ── MODULE PANEL ── */
+  .module-panel { display: none; }
+  .module-panel.active { display: block; }
+
+  .module-header {
+    background: var(--navy);
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding: 32px 36px;
+    position: relative;
+    overflow: hidden;
+  }
+  .module-header::after {
+    content: '';
+    position: absolute; right: -20px; top: -20px;
+    width: 160px; height: 160px; border-radius: 50%;
+    background: rgba(232,160,32,0.10);
+    pointer-events: none;
+  }
+  .module-header .mod-label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold2); margin-bottom: 8px;
+  }
+  .module-header h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--white); font-size: 26px; font-weight: 700;
+    line-height: 1.25; margin-bottom: 12px;
+  }
+  .module-header .mod-desc {
+    color: rgba(255,255,255,0.7); font-size: 15px; font-weight: 300;
+    line-height: 1.6; max-width: 620px;
+  }
+  .mod-meta-row {
+    display: flex; gap: 20px; margin-top: 18px; flex-wrap: wrap;
+  }
+  .mod-meta-pill {
+    background: rgba(255,255,255,0.12);
+    border-radius: 999px; padding: 4px 14px;
+    color: rgba(255,255,255,0.8); font-size: 12px; font-weight: 600;
+  }
+
+  .module-body {
+    background: var(--white);
+    border: 2px solid var(--gray2);
+    border-top: none;
+    border-radius: 0 0 var(--radius) var(--radius);
+    padding: 36px;
+  }
+
+  /* ── SECTIONS WITHIN MODULE ── */
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px; font-weight: 700; color: var(--navy);
+    margin-bottom: 16px; padding-bottom: 10px;
+    border-bottom: 2px solid var(--gray2);
+  }
+  .section-title .section-icon {
+    display: inline-block;
+    background: var(--navy); color: var(--white);
+    border-radius: 8px; padding: 3px 10px;
+    font-size: 12px; font-weight: 700; font-family: 'Source Sans 3', sans-serif;
+    margin-right: 10px; vertical-align: middle;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── QUOTE BLOCKS ── */
+  .quote-block {
+    background: var(--navy);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin: 24px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .quote-block::before {
+    content: '\201C';
+    position: absolute; top: -10px; left: 16px;
+    font-size: 100px; font-family: 'Playfair Display', serif;
+    color: rgba(232,160,32,0.25); line-height: 1;
+    pointer-events: none;
+  }
+  .quote-block p {
+    font-family: 'Playfair Display', serif;
+    color: var(--white); font-size: 19px; font-weight: 700;
+    line-height: 1.55; position: relative; z-index: 1;
+  }
+  .quote-block .quote-attr {
+    color: var(--gold2); font-size: 13px; font-weight: 600;
+    margin-top: 10px; font-family: 'Source Sans 3', sans-serif;
+    position: relative; z-index: 1;
+  }
+
+  /* ── READING CARDS ── */
+  .reading-card {
+    background: var(--gray1);
+    border-left: 4px solid var(--teal);
+    border-radius: 0 10px 10px 0;
+    padding: 20px 22px;
+    margin: 16px 0;
+  }
+  .reading-card h4 {
+    font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 6px;
+  }
+  .reading-card p {
+    font-size: 14px; color: var(--text2); line-height: 1.6;
+  }
+  .reading-card .tag {
+    display: inline-block;
+    background: var(--teal); color: white;
+    border-radius: 4px; font-size: 10px; font-weight: 700;
+    padding: 2px 8px; text-transform: uppercase; letter-spacing: 0.06em;
+    margin-bottom: 8px;
+  }
+
+  /* ── VIDEO PLACEHOLDER ── */
+  .video-placeholder {
+    background: var(--navy);
+    border-radius: var(--radius);
+    padding: 36px 24px;
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .video-placeholder::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px,
+      transparent 1px, transparent 8px
+    );
+  }
+  .play-btn {
+    width: 64px; height: 64px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 16px;
+    position: relative; z-index: 1;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .video-placeholder:hover .play-btn {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 8px rgba(232,160,32,0.25);
+  }
+  .play-btn svg { margin-left: 4px; }
+  .video-placeholder h4 {
+    color: var(--white); font-size: 16px; font-weight: 700;
+    margin-bottom: 6px; position: relative; z-index: 1;
+  }
+  .video-placeholder p {
+    color: rgba(255,255,255,0.6); font-size: 13px;
+    position: relative; z-index: 1;
+  }
+  .video-placeholder .vid-url {
+    display: inline-block; margin-top: 10px;
+    color: var(--gold2); font-size: 12px; font-weight: 600;
+    text-decoration: underline; position: relative; z-index: 1;
+  }
+
+  /* ── REFLECTION / ACTIVITY CARDS ── */
+  .activity-card {
+    background: var(--warm);
+    border: 2px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    margin: 20px 0;
+  }
+  .activity-card .act-label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .activity-card h4 {
+    font-size: 16px; font-weight: 700; color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .activity-card p, .activity-card li {
+    font-size: 14px; color: var(--text2); line-height: 1.65;
+  }
+  .activity-card ul { padding-left: 20px; margin-top: 8px; }
+  .activity-card li { margin-bottom: 6px; }
+
+  .response-field {
+    width: 100%; margin-top: 14px;
+    background: var(--white); border: 1.5px solid var(--gray2);
+    border-radius: 8px; padding: 12px 14px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 14px; color: var(--text); resize: vertical; min-height: 90px;
+    line-height: 1.6; outline: none;
+    transition: border-color 0.2s;
+  }
+  .response-field:focus { border-color: var(--teal); }
+
+  /* ── BELIEF SELF-CHECK ── */
+  .belief-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .belief-item {
+    background: var(--gray1);
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 14px 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex; align-items: center; gap: 10px;
+    font-size: 14px; font-weight: 600; color: var(--text2);
+  }
+  .belief-item:hover { border-color: var(--teal2); background: rgba(10,168,158,0.06); }
+  .belief-item.selected {
+    border-color: var(--green);
+    background: rgba(30,124,74,0.07);
+    color: var(--green);
+  }
+  .belief-item .check-circle {
+    width: 22px; height: 22px; border-radius: 50%;
+    border: 2px solid var(--gray3);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; transition: all 0.2s;
+  }
+  .belief-item.selected .check-circle {
+    background: var(--green); border-color: var(--green);
+    color: white; font-size: 12px;
+  }
+
+  /* ── SAFE HARBOR PLEDGE ── */
+  .harbor-pledge {
+    background: linear-gradient(135deg, var(--navy) 0%, #0A4A80 100%);
+    border-radius: var(--radius);
+    padding: 32px;
+    margin: 24px 0;
+  }
+  .harbor-pledge h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold2); font-size: 20px; margin-bottom: 16px;
+    text-align: center;
+  }
+  .pledge-list {
+    list-style: none; padding: 0;
+  }
+  .pledge-list li {
+    color: var(--white); font-size: 15px; font-weight: 400;
+    padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-left: 24px; position: relative; line-height: 1.5;
+  }
+  .pledge-list li:last-child { border-bottom: none; }
+  .pledge-list li::before {
+    content: '★';
+    position: absolute; left: 0;
+    color: var(--gold); font-size: 12px; top: 12px;
+  }
+
+  /* ── STATS ROW ── */
+  .stats-row {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 16px; margin: 24px 0;
+  }
+  .stat-card {
+    background: var(--navy);
+    border-radius: 12px; padding: 20px;
+    text-align: center;
+  }
+  .stat-card .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px; font-weight: 900; color: var(--gold2); line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-card .stat-label {
+    color: rgba(255,255,255,0.7); font-size: 13px; line-height: 1.4;
+  }
+
+  /* ── CHECK YOUR BIAS ── */
+  .bias-scenario {
+    background: var(--gray1);
+    border-radius: 10px; padding: 18px 20px; margin: 12px 0;
+    border-left: 4px solid var(--gold);
+  }
+  .bias-scenario p { font-size: 14px; color: var(--text); line-height: 1.65; }
+  .bias-scenario .scenario-label {
+    font-size: 11px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--gold); margin-bottom: 6px;
+  }
+
+  /* ── IMPLEMENTATION TABLE ── */
+  .impl-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  .impl-table th {
+    background: var(--navy); color: var(--white);
+    padding: 10px 14px; text-align: left; font-weight: 700; font-size: 13px;
+  }
+  .impl-table th:first-child { border-radius: 8px 0 0 0; }
+  .impl-table th:last-child { border-radius: 0 8px 0 0; }
+  .impl-table td {
+    padding: 11px 14px; border-bottom: 1px solid var(--gray2);
+    color: var(--text2); vertical-align: top; line-height: 1.55;
+  }
+  .impl-table tr:nth-child(even) td { background: var(--gray1); }
+  .impl-table tr:last-child td { border-bottom: none; }
+  .impl-table tr:last-child td:first-child { border-radius: 0 0 0 8px; }
+  .impl-table tr:last-child td:last-child { border-radius: 0 0 8px 0; }
+
+  /* ── PROGRESS & NAV BUTTONS ── */
+  .module-progress {
+    margin: 28px 0 16px;
+  }
+  .progress-label {
+    font-size: 12px; font-weight: 700; color: var(--text2);
+    text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 7px;
+  }
+  .progress-track {
+    height: 6px; background: var(--gray2); border-radius: 999px; overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%; background: linear-gradient(90deg, var(--teal), var(--teal2));
+    border-radius: 999px; transition: width 0.5s ease; width: 0%;
+  }
+
+  .btn-row {
+    display: flex; gap: 12px; justify-content: flex-end;
+    margin-top: 32px; flex-wrap: wrap;
+  }
+  .btn {
+    padding: 12px 28px; border-radius: 8px; font-size: 14px;
+    font-weight: 700; cursor: pointer; transition: all 0.2s;
+    border: none; font-family: 'Source Sans 3', sans-serif;
+    letter-spacing: 0.02em;
+  }
+  .btn-primary {
+    background: var(--navy); color: var(--white);
+  }
+  .btn-primary:hover { background: var(--navy2); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--navy);
+    border: 2px solid var(--navy);
+  }
+  .btn-secondary:hover { background: var(--gray1); }
+  .btn-complete {
+    background: var(--green); color: var(--white);
+  }
+  .btn-complete:hover { background: #186040; transform: translateY(-1px); }
+
+  .completion-msg {
+    display: none;
+    background: rgba(30,124,74,0.1);
+    border: 2px solid var(--green);
+    border-radius: 10px; padding: 16px 20px; margin-top: 16px;
+    color: var(--green); font-size: 15px; font-weight: 700;
+    text-align: center;
+  }
+
+  /* ── SPACERS ── */
+  .section-gap { height: 36px; }
+
+  @media (max-width: 700px) {
+    .module-nav { grid-template-columns: 1fr 1fr; }
+    .belief-grid { grid-template-columns: 1fr; }
+    .stats-row { grid-template-columns: 1fr; }
+    .module-body { padding: 20px 16px; }
+    .module-header { padding: 24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="brand">
+    <div class="brand-icon">⚓</div>
+    <div>
+      <div class="brand-text">Easton Elementary</div>
+      <div class="brand-sub">Community Schools Professional Learning</div>
+    </div>
+  </div>
+  <div style="color:rgba(255,255,255,0.5); font-size:13px;" id="global-progress-text">Module 1 of 4</div>
+  <div class="progress-bar-global"><div class="progress-bar-fill" id="global-bar"></div></div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">Asynchronous PD Series · 4 Modules · 30 min each</div>
+  <h1>You Are Every Child's<br><span>Safe Harbor</span></h1>
+  <p class="hero-sub">A professional learning series on Community Schools — what they are, why they matter, and how every staff member plays a role in changing children's lives.</p>
+  <div class="hero-meta">
+    <span class="hero-meta-item"><span class="dot"></span> 4 Modules</span>
+    <span class="hero-meta-item"><span class="dot"></span> ~30 min each</span>
+    <span class="hero-meta-item"><span class="dot"></span> Reflection activities included</span>
+    <span class="hero-meta-item"><span class="dot"></span> Self-paced</span>
+  </div>
+</section>
+
+<!-- MAIN -->
+<div class="main-layout">
+
+  <!-- MODULE TABS -->
+  <nav class="module-nav" id="modNav">
+    <div class="mod-tab active" onclick="showModule(1)" id="tab-1">
+      <div class="check-icon">✓</div>
+      <div class="tab-num">Module 1</div>
+      <div class="tab-title">What Is a Community School?</div>
+      <div class="tab-time">~30 min</div>
+    </div>
+    <div class="mod-tab" onclick="showModule(2)" id="tab-2">
+      <div class="check-icon">✓</div>
+      <div class="tab-num">Module 2</div>
+      <div class="tab-title">Equity, Belief &amp; Bias</div>
+      <div class="tab-time">~30 min</div>
+    </div>
+    <div class="mod-tab" onclick="showModule(3)" id="tab-3">
+      <div class="check-icon">✓</div>
+      <div class="tab-num">Module 3</div>
+      <div class="tab-title">Know the Child, Teach the Child</div>
+      <div class="tab-time">~30 min</div>
+    </div>
+    <div class="mod-tab" onclick="showModule(4)" id="tab-4">
+      <div class="check-icon">✓</div>
+      <div class="tab-num">Module 4</div>
+      <div class="tab-title">You Are Changing Lives</div>
+      <div class="tab-time">~30 min</div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- MODULE 1 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="module-panel active" id="panel-1">
+    <div class="module-header">
+      <div class="mod-label">Module 1 of 4</div>
+      <h2>What Is a Community School?</h2>
+      <p class="mod-desc">Explore the vision, structure, and purpose of community schools — and understand how Easton Elementary is a catalyst for equity and opportunity for every child.</p>
+      <div class="mod-meta-row">
+        <span class="mod-meta-pill">📖 Reading</span>
+        <span class="mod-meta-pill">🎬 Video</span>
+        <span class="mod-meta-pill">✍️ Reflection</span>
+        <span class="mod-meta-pill">⏱ ~30 min</span>
+      </div>
+    </div>
+    <div class="module-body">
+
+      <!-- Objectives -->
+      <p class="section-title"><span class="section-icon">OBJECTIVES</span> Learning Goals</p>
+      <div class="activity-card">
+        <div class="act-label">By the end of this module, you will be able to:</div>
+        <ul>
+          <li>Define what a community school is and how it differs from a traditional school</li>
+          <li>Describe the four pillars of a community schools strategy</li>
+          <li>Articulate why community schools are a driver for equity</li>
+          <li>Identify your own role in the community school vision at Easton Elementary</li>
+        </ul>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Quote -->
+      <div class="quote-block">
+        <p>A high-quality education should not be determined by a child's zip code.</p>
+        <div class="quote-attr">— The Community Schools Equity Principle</div>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Reading -->
+      <p class="section-title"><span class="section-icon">READING</span> Core Concepts</p>
+
+      <div class="reading-card">
+        <div class="tag">Key Concept</div>
+        <h4>What Is a Community School?</h4>
+        <p>A community school is both a place and a set of partnerships — between a school and the community organizations, businesses, health providers, and families that surround it. It operates as the hub of the neighborhood, open and active before school, after school, on evenings and weekends. Rather than expecting students and families to navigate siloed systems alone, a community school brings support directly to where children are.</p>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Equity Driver</div>
+        <h4>Community Schools as a Catalyst for Equity</h4>
+        <p>Community schools are one of the most powerful evidence-based strategies for closing opportunity gaps. They recognize that unequal outcomes in education are not the result of student ability — they are the result of unequal access to resources, stability, and support. A community school levels that playing field by wrapping students and families with what they need to succeed: healthcare, mental health services, enrichment programs, family supports, and strong academics — all in one place.</p>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Four Pillars</div>
+        <h4>The Four Pillars of Community Schools</h4>
+        <p><strong>1. Integrated student supports</strong> — health, mental health, nutrition, and social services that remove barriers to learning.<br>
+        <strong>2. Expanded and enriched learning</strong> — before/after school, summer programs, arts, and enrichment that extend opportunity.<br>
+        <strong>3. Active family and community engagement</strong> — families as true partners in school life and decision-making.<br>
+        <strong>4. Collaborative leadership and practice</strong> — staff, families, community partners, and students sharing voice and accountability.</p>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Video -->
+      <p class="section-title"><span class="section-icon">VIDEO</span> Multimedia Learning</p>
+      <div class="video-placeholder" onclick="window.open(&#39;https://www.youtube.com/watch?v=HlMBUeBjhGc&#39;,&#39;_blank&#39;)">
+        <div class="play-btn">
+          <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+        </div>
+        <h4>What Is a Community School? — Coalition for Community Schools</h4>
+        <p>An overview of the community school strategy, featuring real schools and student stories.</p>
+        <span class="vid-url">youtube.com/watch?v=HlMBUeBjhGc</span>
+      </div>
+
+      <div class="video-placeholder" onclick="window.open(&#39;https://www.youtube.com/watch?v=4YSmAlOBpuA&#39;,&#39;_blank&#39;)" style="margin-top:12px;">
+        <div class="play-btn">
+          <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+        </div>
+        <h4>Community Schools: Equal Opportunity for All — Learning Policy Institute</h4>
+        <p>Research overview on how community schools reduce opportunity gaps and drive equity.</p>
+        <span class="vid-url">youtube.com/watch?v=4YSmAlOBpuA</span>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Reflection -->
+      <p class="section-title"><span class="section-icon">ACTIVITY</span> Guided Reflection</p>
+
+      <div class="activity-card">
+        <div class="act-label">Reflection 1 — Your Role</div>
+        <h4>Where do you fit in the community school vision?</h4>
+        <p>Every staff member — teachers, support staff, administrators, custodians, cafeteria workers — plays a role in a community school. Think about your specific position at Easton Elementary.</p>
+        <textarea class="response-field" placeholder="Describe two or three specific ways YOUR role contributes to making Easton a true community school. Think about your daily interactions with students and families..."></textarea>
+      </div>
+
+      <div class="activity-card">
+        <div class="act-label">Reflection 2 — The Zip Code Question</div>
+        <h4>"A high-quality education should not be determined by a child's zip code."</h4>
+        <p>Reflect honestly on this statement in the context of Easton Elementary and your students' community.</p>
+        <textarea class="response-field" placeholder="What does this principle mean to you personally? What have you seen or experienced that connects to this idea?"></textarea>
+      </div>
+
+      <div class="module-progress">
+        <div class="progress-label">Module 1 Progress</div>
+        <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-complete" onclick="completeModule(1)">✓ Mark Module 1 Complete</button>
+        <button class="btn btn-primary" onclick="showModule(2)">Next Module →</button>
+      </div>
+      <div class="completion-msg" id="complete-msg-1">✓ Module 1 complete! Great work. Move on to Module 2 when you're ready.</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- MODULE 2 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="module-panel" id="panel-2">
+    <div class="module-header">
+      <div class="mod-label">Module 2 of 4</div>
+      <h2>Equity, Belief &amp; Bias</h2>
+      <p class="mod-desc">Examine your deepest beliefs about student potential, confront the unconscious biases that can limit children, and commit to a high-expectations mindset for every learner at Easton.</p>
+      <div class="mod-meta-row">
+        <span class="mod-meta-pill">📖 Reading</span>
+        <span class="mod-meta-pill">🎬 Video</span>
+        <span class="mod-meta-pill">✍️ Self-Assessment</span>
+        <span class="mod-meta-pill">⏱ ~30 min</span>
+      </div>
+    </div>
+    <div class="module-body">
+
+      <p class="section-title"><span class="section-icon">OBJECTIVES</span> Learning Goals</p>
+      <div class="activity-card">
+        <div class="act-label">By the end of this module, you will be able to:</div>
+        <ul>
+          <li>Define equity as it applies to community schools and student outcomes</li>
+          <li>Examine your personal beliefs about the potential of all students</li>
+          <li>Recognize how unconscious bias is formed and how it impacts children</li>
+          <li>Identify concrete strategies to interrupt bias in daily practice</li>
+        </ul>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <div class="quote-block">
+        <p>Equity is the principle of providing every student with the specific resources, opportunities, and support they need to reach their full academic and social potential — regardless of their background, race, or circumstance.</p>
+        <div class="quote-attr">— Easton Elementary Community Schools Framework</div>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">READING</span> Understanding Equity</p>
+
+      <div class="reading-card">
+        <div class="tag">Equity vs. Equality</div>
+        <h4>The Difference That Matters</h4>
+        <p>Equality means giving every student the same thing. Equity means giving every student what they specifically need. A child who arrives to school hungry, exhausted, or carrying trauma does not need the same intervention as a child who arrives rested and supported. Equity requires us to see each student's full context — and respond to it.</p>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Research Finding</div>
+        <h4>The Power of Belief</h4>
+        <p>Decades of research — from Rosenthal's Pygmalion studies to current work by scholars like Gloria Ladson-Billings — show that teacher beliefs about student potential directly affect student outcomes. When educators genuinely believe all students can learn at high levels, and communicate that belief through their actions, students perform at higher levels. The reverse is also true. Your belief is not a background condition — it is an active instructional variable.</p>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">ACTIVITY</span> Belief Self-Check</p>
+
+      <div class="activity-card">
+        <div class="act-label">Self-Assessment — Check Your Beliefs</div>
+        <h4>Do you believe — truly believe — that ALL of these groups of students can and will learn?</h4>
+        <p style="margin-bottom:14px;">Click each group to affirm your belief. This is a personal reflection — there is no judgment here, only honesty.</p>
+        <div class="belief-grid" id="beliefGrid">
+          <div class="belief-item" onclick="toggleBelief(this)">
+            <div class="check-circle"></div>All children can and will learn
+          </div>
+          <div class="belief-item" onclick="toggleBelief(this)">
+            <div class="check-circle"></div>All economically disadvantaged students can and will learn
+          </div>
+          <div class="belief-item" onclick="toggleBelief(this)">
+            <div class="check-circle"></div>All boys can and will learn
+          </div>
+          <div class="belief-item" onclick="toggleBelief(this)">
+            <div class="check-circle"></div>All girls can and will learn
+          </div>
+          <div class="belief-item" onclick="toggleBelief(this)">
+            <div class="check-circle"></div>All African American students can and will learn
+          </div>
+          <div class="belief-item" onclick="toggleBelief(this)">
+            <div class="check-circle"></div>All students with disabilities can and will learn
+          </div>
+        </div>
+        <textarea class="response-field" placeholder="Were any of these harder to click than others? Sit with that honestly. What might that hesitation reveal? Write your reflection here..."></textarea>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">READING</span> Check Your Bias</p>
+
+      <div class="reading-card">
+        <div class="tag">Neuroscience</div>
+        <h4>How Bias Forms — and Why It Matters</h4>
+        <p>Research in social neuroscience tells us that human brains form initial impressions within the first 3–5 seconds of encountering another person. These split-second judgments draw on a lifetime of absorbed cultural messages, personal experiences, and systemic narratives — many of which contain racial, economic, and gender biases. When unchecked, these instant assessments shape how we interact with children: whose hand we call on, who gets the benefit of the doubt, who we believe can handle advanced work, and who we unconsciously hold to lower expectations.</p>
+      </div>
+
+      <div class="bias-scenario">
+        <div class="scenario-label">Scenario to Consider</div>
+        <p>A student arrives late to class for the third time this week. Before they've said a word, what is your internal reaction? What assumptions are you already making — about their family, their motivation, their home? Now ask: what might they be carrying that you don't know about?</p>
+      </div>
+
+      <div class="bias-scenario">
+        <div class="scenario-label">Scenario to Consider</div>
+        <p>You're forming reading groups in September. You notice you've sorted students in a pattern that closely matches their racial and economic demographics. What assumptions shaped those groupings? What do you do next?</p>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Video -->
+      <p class="section-title"><span class="section-icon">VIDEO</span> Multimedia Learning</p>
+      <div class="video-placeholder" onclick="window.open(&#39;https://www.youtube.com/watch?v=dVo0bxiqaN8&#39;,&#39;_blank&#39;)">
+        <div class="play-btn">
+          <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+        </div>
+        <h4>Unconscious Bias — How It Affects Our Everyday Decisions (Harvard)</h4>
+        <p>A research-based look at how implicit bias operates and how educators can interrupt it.</p>
+        <span class="vid-url">youtube.com/watch?v=dVo0bxiqaN8</span>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">ACTIVITY</span> Guided Reflection</p>
+      <div class="activity-card">
+        <div class="act-label">Reflection — Interrupting Bias</div>
+        <h4>What is one specific bias you are willing to name and work to interrupt?</h4>
+        <p>It takes courage to be honest here. But the children at Easton Elementary need you to be. Describe one pattern — in your assumptions, your classroom interactions, or your reactions — that you want to consciously change.</p>
+        <textarea class="response-field" placeholder="Be specific. What is the bias? When does it surface? What will you do differently starting tomorrow?"></textarea>
+      </div>
+
+      <div class="module-progress">
+        <div class="progress-label">Module 2 Progress</div>
+        <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-secondary" onclick="showModule(1)">← Previous</button>
+        <button class="btn btn-complete" onclick="completeModule(2)">✓ Mark Module 2 Complete</button>
+        <button class="btn btn-primary" onclick="showModule(3)">Next Module →</button>
+      </div>
+      <div class="completion-msg" id="complete-msg-2">✓ Module 2 complete! This reflection takes real courage — thank you.</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- MODULE 3 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="module-panel" id="panel-3">
+    <div class="module-header">
+      <div class="mod-label">Module 3 of 4</div>
+      <h2>Know the Child, Teach the Child</h2>
+      <p class="mod-desc">Understand the whole-child lens — what children experience outside school, what they carry into our classrooms, and why deep knowledge of each child is the foundation of great teaching.</p>
+      <div class="mod-meta-row">
+        <span class="mod-meta-pill">📖 Reading</span>
+        <span class="mod-meta-pill">🎬 Video</span>
+        <span class="mod-meta-pill">✍️ Case Study</span>
+        <span class="mod-meta-pill">⏱ ~30 min</span>
+      </div>
+    </div>
+    <div class="module-body">
+
+      <p class="section-title"><span class="section-icon">OBJECTIVES</span> Learning Goals</p>
+      <div class="activity-card">
+        <div class="act-label">By the end of this module, you will be able to:</div>
+        <ul>
+          <li>Articulate why whole-child knowledge is inseparable from effective teaching</li>
+          <li>Identify the key questions every educator should consider about each of their students</li>
+          <li>Understand how adverse childhood experiences affect learning and behavior</li>
+          <li>Describe at least three concrete strategies to better know your students</li>
+        </ul>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <div class="quote-block">
+        <p>In order to teach a child well… you must know a child well.</p>
+        <div class="quote-attr">— Community Schools Principle, Easton Elementary</div>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">READING</span> The Whole Child</p>
+
+      <div class="reading-card">
+        <div class="tag">Foundational Principle</div>
+        <h4>They Show Up Every Day Counting on Us</h4>
+        <p>Our students walk through Easton's doors every morning carrying everything their lives contain — joy, hunger, fear, exhaustion, trauma, love, curiosity, and hope. They don't leave their home lives at the door. Neither do we. But unlike adults, they have no power over their circumstances. They depend entirely on the adults in this building to see them, know them, and care for them. That is not just a moral calling — it is a precondition for learning.</p>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Whole-Child Lens</div>
+        <h4>The Questions We Must Ask</h4>
+        <p>Before we can reach a child academically, we must know where they are holistically. For every student, we should be asking: Are they fed? Can they see the board? Are they afraid — at home, on the way to school, in this building? Are they sleeping? Did they witness violence last night? Are they the caregiver for a younger sibling? Are they dealing with a family crisis? The answers to these questions change how we teach — and whether we reach.</p>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-num">1 in 5</div>
+          <div class="stat-label">children in the US experience food insecurity — it directly impairs concentration and memory</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">45%</div>
+          <div class="stat-label">of US children have experienced at least one adverse childhood experience (ACE)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">61%</div>
+          <div class="stat-label">of children who feel connected to a caring adult at school show improved academic outcomes</div>
+        </div>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Trauma &amp; Learning</div>
+        <h4>What Adverse Experiences Do to the Learning Brain</h4>
+        <p>Chronic stress, trauma, and instability physically alter brain development in children. The amygdala — the brain's threat-detection center — becomes hyperactivated in children who experience ACEs, making it harder to regulate emotions, focus, and take in new information. A child who "acts out" in class may be responding to genuine neurological distress, not choosing misbehavior. When we understand behavior as communication, we respond with curiosity rather than punishment.</p>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Video -->
+      <p class="section-title"><span class="section-icon">VIDEO</span> Multimedia Learning</p>
+      <div class="video-placeholder" onclick="window.open(&#39;https://www.youtube.com/watch?v=95ovIJ3dsNk&#39;,&#39;_blank&#39;)">
+        <div class="play-btn">
+          <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+        </div>
+        <h4>How Childhood Trauma Affects Health Across a Lifetime — Nadine Burke Harris (TED)</h4>
+        <p>A landmark talk on adverse childhood experiences and what schools and communities can do in response.</p>
+        <span class="vid-url">youtube.com/watch?v=95ovIJ3dsNk</span>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">READING</span> Strategies to Know Your Students</p>
+
+      <div class="reading-card">
+        <div class="tag">Strategy</div>
+        <h4>Morning Check-Ins</h4>
+        <p>A 30-second individual greeting at the door each morning — making eye contact, using the child's name, and asking a simple question — is one of the highest-leverage practices in relationship-building. Research shows that personal greetings reduce behavior incidents by up to 9% and increase academic engagement meaningfully.</p>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Strategy</div>
+        <h4>2x10 Relationship Building</h4>
+        <p>For your most challenging students — those you find it hardest to connect with — spend 2 minutes a day for 10 consecutive days having a genuine personal conversation (not about behavior or academics). Research by Raymond Wlodkowski shows this simple practice transforms the relationship and dramatically reduces behavior referrals.</p>
+      </div>
+
+      <div class="reading-card">
+        <div class="tag">Strategy</div>
+        <h4>Student Interest Surveys</h4>
+        <p>At the start of the year, give every student a brief survey about their interests, family, hobbies, and dreams. Post their answers where you can reference them. Build lessons, examples, and relationships on what matters to them — not just what's in the curriculum. When children see themselves in their education, they engage.</p>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">ACTIVITY</span> Case Study Activity</p>
+
+      <div class="activity-card">
+        <div class="act-label">Case Study — Who Is This Child?</div>
+        <h4>Think about one student who has been challenging for you this year.</h4>
+        <p>Not the behavior — the child. Answer the following questions honestly:</p>
+        <ul style="margin:12px 0 12px 20px; line-height:2;">
+          <li>Do you know what this child's home life is like?</li>
+          <li>Do you know if they go to bed hungry? If they're afraid?</li>
+          <li>Do you know what they love — what lights them up?</li>
+          <li>Have you had a conversation with them that had nothing to do with behavior or grades?</li>
+          <li>Does this child know, beyond any doubt, that you care about them?</li>
+        </ul>
+        <textarea class="response-field" placeholder="Reflect on your answers above. What don&#39;t you know about this child? What will you do this week to learn it?"></textarea>
+      </div>
+
+      <div class="activity-card">
+        <div class="act-label">Action Planning</div>
+        <h4>Your "Know My Kids" Commitment</h4>
+        <p>The goal is to truly know every one of your students. Write your plan for how you will do that.</p>
+        <textarea class="response-field" placeholder="What specific strategy will you implement to better know your students? When will you start? How will you track your progress?"></textarea>
+      </div>
+
+      <div class="module-progress">
+        <div class="progress-label">Module 3 Progress</div>
+        <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-secondary" onclick="showModule(2)">← Previous</button>
+        <button class="btn btn-complete" onclick="completeModule(3)">✓ Mark Module 3 Complete</button>
+        <button class="btn btn-primary" onclick="showModule(4)">Final Module →</button>
+      </div>
+      <div class="completion-msg" id="complete-msg-3">✓ Module 3 complete! One module left — the most important one.</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- MODULE 4 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="module-panel" id="panel-4">
+    <div class="module-header" style="background: linear-gradient(135deg, #0A4A14 0%, #0D6B26 100%);">
+      <div class="mod-label" style="color:var(--gold2)">Module 4 of 4</div>
+      <h2>You Are Changing Lives</h2>
+      <p class="mod-desc">Commit to the Safe Harbor promise. Understand your irreplaceable role in the lives of children. Carry your WHY — your North Star — into every day you come to Easton Elementary.</p>
+      <div class="mod-meta-row">
+        <span class="mod-meta-pill">📖 Reading</span>
+        <span class="mod-meta-pill">🎬 Video</span>
+        <span class="mod-meta-pill">✍️ Commitment</span>
+        <span class="mod-meta-pill">⏱ ~30 min</span>
+      </div>
+    </div>
+    <div class="module-body">
+
+      <p class="section-title"><span class="section-icon">OBJECTIVES</span> Learning Goals</p>
+      <div class="activity-card">
+        <div class="act-label">By the end of this module, you will be able to:</div>
+        <ul>
+          <li>Describe the Safe Harbor framework and your role within it</li>
+          <li>Articulate your personal "WHY" — your North Star in this work</li>
+          <li>Identify concrete actions for implementing the community school strategy at Easton</li>
+          <li>Make a personal commitment to being a life-changing presence for children</li>
+        </ul>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <div class="quote-block">
+        <p>Be kind — for everyone you meet is fighting a difficult battle. Our students are no different. They need us to see it, honor it, and meet them there.</p>
+        <div class="quote-attr">— Community Schools, Easton Elementary</div>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Safe Harbor -->
+      <p class="section-title"><span class="section-icon">READING</span> The Safe Harbor Plan</p>
+
+      <div class="reading-card">
+        <div class="tag">Core Framework</div>
+        <h4>What Is a Safe Harbor?</h4>
+        <p>A safe harbor is a place of refuge — calm in the middle of a storm. For many of our students, Easton Elementary is the most stable, safe, and caring environment in their lives. Their home may be chaotic, their neighborhood may be dangerous, their circumstances may be overwhelming. But when they walk through our doors, they should know — without question — that they are safe, they are loved, and there is someone here who will fight for them. That is the Safe Harbor promise. And you are the one who keeps it.</p>
+      </div>
+
+      <div class="harbor-pledge">
+        <h3>⚓ The Safe Harbor Pledge</h3>
+        <ul class="pledge-list">
+          <li>We must know a child well</li>
+          <li>We must listen to the voices of children</li>
+          <li>We must connect with each child's heart</li>
+          <li>We must advocate for children and be their voice</li>
+          <li>We must commit to making a difference in the lives of children</li>
+          <li>We must stay true to our WHY — our North Star</li>
+          <li>Community Schools are children's Safe Harbor. We are changing lives.</li>
+        </ul>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Video -->
+      <p class="section-title"><span class="section-icon">VIDEO</span> Multimedia Learning</p>
+      <div class="video-placeholder" onclick="window.open(&#39;https://www.youtube.com/watch?v=l-gQLqv9f4o&#39;,&#39;_blank&#39;)">
+        <div class="play-btn">
+          <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+        </div>
+        <h4>Every Kid Needs a Champion — Rita Pierson (TED)</h4>
+        <p>One of the most-watched education talks of all time. A passionate call to every educator to be the champion each child needs.</p>
+        <span class="vid-url">youtube.com/watch?v=SFnMTHhKdkw</span>
+      </div>
+
+      <div class="section-gap"></div>
+
+      <!-- Implementation -->
+      <p class="section-title"><span class="section-icon">READING</span> Implementing Community Schools at Easton</p>
+
+      <table class="impl-table">
+        <thead>
+          <tr>
+            <th>Strategy Area</th>
+            <th>What Staff Can Do</th>
+            <th>Community School Connection</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Know Your Students</strong></td>
+            <td>Morning greetings, interest surveys, 2x10 conversations, home visits</td>
+            <td>Integrated student supports begin with knowing what students need</td>
+          </tr>
+          <tr>
+            <td><strong>Connect Families</strong></td>
+            <td>Positive first calls, multilingual outreach, removing judgment, inviting participation</td>
+            <td>Active family and community engagement as a core pillar</td>
+          </tr>
+          <tr>
+            <td><strong>Address Barriers</strong></td>
+            <td>Refer to the Community School Coordinator for healthcare, food, clothing, housing, mental health</td>
+            <td>Integrated supports remove the obstacles between students and learning</td>
+          </tr>
+          <tr>
+            <td><strong>High Expectations</strong></td>
+            <td>Believe every child can learn, communicate that belief daily, refuse to give up</td>
+            <td>Equity demands that every child receives what they need to reach their potential</td>
+          </tr>
+          <tr>
+            <td><strong>Shared Leadership</strong></td>
+            <td>Participate in school decision-making, amplify student and family voices, collaborate</td>
+            <td>Collaborative leadership makes community schools sustainable and accountable</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="section-gap"></div>
+
+      <p class="section-title"><span class="section-icon">ACTIVITY</span> Final Commitments</p>
+
+      <div class="activity-card">
+        <div class="act-label">Reflection — Your North Star</div>
+        <h4>What is your WHY?</h4>
+        <p>Why did you choose to work with children? What brought you to Easton Elementary? What gets you up on the hard days? Your WHY is your North Star — the thing that keeps you grounded and purposeful when the work is difficult.</p>
+        <textarea class="response-field" placeholder="Write your WHY here. Be specific and personal. This is your North Star statement — the compass that will guide you in this work every single day..."></textarea>
+      </div>
+
+      <div class="activity-card">
+        <div class="act-label">Action Commitment</div>
+        <h4>Three things I commit to doing differently starting tomorrow:</h4>
+        <p>Based on everything you've learned in these four modules, what will you change or start doing? Be specific and actionable.</p>
+        <textarea class="response-field" style="min-height: 120px;" placeholder="1. I commit to...
+2. I commit to...
+3. I commit to..."></textarea>
+      </div>
+
+      <div class="activity-card" style="background:var(--navy); border-color: var(--gold);">
+        <div class="act-label" style="color:var(--gold2);">Final Reflection</div>
+        <h4 style="color:var(--white);">Community Schools — you are changing lives.</h4>
+        <p style="color:rgba(255,255,255,0.8);">The children at Easton Elementary do not choose their circumstances. They do not choose their zip code, their family's income, their home's stability, or the challenges they face. But they chose to come to school today. They walked through those doors and they are counting on you. You are their safe harbor. You are the person who may be the reason a child makes it — the adult who saw them, knew them, believed in them, and refused to give up. That is not a small thing. That is everything.</p>
+        <textarea class="response-field" style="background:rgba(255,255,255,0.1); border-color: rgba(232,160,32,0.4); color:var(--white); margin-top:16px;" placeholder="Write a final message to yourself — something to return to on a hard day. What do you want to remember about why this work matters?"></textarea>
+      </div>
+
+      <div class="module-progress">
+        <div class="progress-label">Module 4 Progress</div>
+        <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-secondary" onclick="showModule(3)">← Previous</button>
+        <button class="btn btn-complete" onclick="completeModule(4)" style="background:#B8860B; font-size:15px; padding:14px 32px;">⚓ Complete PD Series</button>
+      </div>
+      <div class="completion-msg" id="complete-msg-4" style="font-size:17px; padding:24px;">
+        ⚓ You have completed all four modules of the Easton Elementary Community Schools PD Series.<br>
+        <span style="font-size:14px; font-weight:400; display:block; margin-top:8px;">Thank you for your commitment to the children and families of Easton Elementary. You are their Safe Harbor. You are changing lives.</span>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /main-layout -->
+
+<script>
+  var completedModules = {};
+
+  function showModule(n) {
+    document.querySelectorAll('.module-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.mod-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('panel-' + n).classList.add('active');
+    document.getElementById('tab-' + n).classList.add('active');
+    document.getElementById('global-progress-text').textContent = 'Module ' + n + ' of 4';
+    var completed = Object.keys(completedModules).length;
+    document.getElementById('global-bar').style.width = (completed / 4 * 100) + '%';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function completeModule(n) {
+    completedModules[n] = true;
+    document.getElementById('tab-' + n).classList.add('completed');
+    document.getElementById('complete-msg-' + n).style.display = 'block';
+    var completed = Object.keys(completedModules).length;
+    document.getElementById('global-bar').style.width = (completed / 4 * 100) + '%';
+  }
+
+  function toggleBelief(el) {
+    el.classList.toggle('selected');
+    var c = el.querySelector('.check-circle');
+    if (el.classList.contains('selected')) {
+      c.innerHTML = '✓';
+    } else {
+      c.innerHTML = '';
+    }
+  }
+</script>
+
+
+</body></html>
